@@ -1,0 +1,16 @@
+[package]
+name = "runner"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+gilrs = "0.11.1"
+tudelft-serial-upload = "2"
+crossterm = "0.27"
+crossbeam-channel = "0.5"
+ratatui = "0.29"
+common-lib = { path = "../common-lib" }
+tokio = { version = "1.50.0", features = ["rt", "rt-multi-thread", "macros"] }
+shaddup = "0.1.0"

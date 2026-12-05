@@ -1,0 +1,11 @@
+[package]
+name = "template-project"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+tudelft-quadrupel = { path = "../tudelft-quadrupel"}
+micromath = "2"
+common-lib = { path = "../common-lib" }

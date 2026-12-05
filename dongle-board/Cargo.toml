@@ -1,0 +1,11 @@
+[package]
+name = "dongle-board"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "dongle"
+path = "src/main.rs"
+
+[dependencies]
+tudelft-quadrupel = "3.0.1"
